@@ -1,0 +1,110 @@
+@font-face {
+    font-family:Montserrat ;
+    src: url(./fonts/Montserrat-SemiBold.ttf);
+}
+*{
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Montserrat,sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #1e1e2f;
+    height: 100vh;
+    margin: 0;
+    font-size: 16px;
+}
+
+.container{
+    background: #2c2c3e;
+    width: 100%;
+    border-radius: 25px;
+    box-shadow: #2c2c3e;
+    padding: 40px;
+    max-width: 400px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.6);
+    animation: fadeIn 2s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.todo-header{
+    color:#fff ;
+    font-size: 2rem;
+    margin-left: 10px;
+}
+
+.input-group{
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.input-todo{
+    border-radius: 10px;
+    background-color: #fff;
+    padding: 0 35px;
+    border: none;
+    font-size: 16px;
+}
+
+.input-group button{
+    border-radius: 8px;
+    border: none;
+    background-color: #ffcc00;
+    font-size: 18px;
+    padding: 10px 15px;
+    cursor: pointer;
+}
+
+.input-group button:hover{
+    background-color: #e4b601;
+     box-shadow: 3px 3px 10px 4px  rgba(0, 0, 0, 0.4);
+}
+
+.list-item{
+    list-style: none;
+    padding: 0;
+}
+
+.todo-items{
+    background:#5d5dc1;
+    color: #fff;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    animation: sideIn 0.4s ease;
+}
+
+@keyframes sideIn {
+   from { opacity: 0; transform: translateX(-20px); }
+  to { opacity: 1; transform: translateX(0); } 
+}
+
+.todo-items.done{
+    text-decoration: line-through;
+    opacity: 0.6;
+}
+
+.todo-items i{
+    cursor: pointer;
+    color: #fff;
+    transition: scale(1.2);
+}
+
+.todo-items i:hover{
+    transform: scale(1.2);
+}
+
+@keyframes fadeOut {
+    to {opacity: 0; transform:  translateX(20px);}
+}
+
